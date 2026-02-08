@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro</title>
+</head>
+<body>
+    <header>
+        <h1>Formulario de Prueba</h1>
+        <a href="index.html">Volver al inicio</a>
+    </header>
+    <hr>
+
+    <main>
+       <form action="https://httpbin.org/post" method="post">
+
+        <label for="usuario">Nombre de Usuario:</label><br>
+        <input type="text" id="usuario" name="username" placeholder="Escribe tu usuario" required>
+        <br><br>
+
+        <label for="clave">Contraseña:</label><br>
+        <input type="password" id="clave" name="password" required> 
+        <br><br>
+
+        <p>Selecciona turno de preferencia:</p>
+        <input type="radio" id="manana" name="turno" value="mañana">
+        <label for="manana">Mañana</label><br>
+        <input type="radio" id="noche" name="turno" value="noche">
+        <label for="noche">Noche</label>
+        <br><br>
+
+        <p>Lenguajes de interes:</p>
+        <input type="checkbox" id="html" name="lenguajes" value="html">
+        <label for="html">HTML</label><br>
+        <input type="checkbox" id="css" name="lenguajes" value="css">
+        <label for="ccs">CSS</label><br>
+        <input type="checkbox" id="js" name="lenguajes" value="javascript">
+        <label for="js">JavaScript</label>
+        <br><br>
+
+        <label for="ciudad">Ciudad de Residencia:</label><br>
+        <select id="ciudad" name="ciudad">
+              <option value="santo_domingo">Santo Domingo</option>
+            <option value="san_pedro_de_macoris">San Pedro De Macoris</option>
+            <option value="la_romana">La Romana</option>
+            <option value="otra">Otra</option>
+        </select>
+        <br><br>
+
+        <label for="comentarios">Comentarios adicionales:</label><br>
+        <textarea name="comentarios" name="comentarios" rows="4" cols="30" placeholder="Escribe aqui..."></textarea>
+        <br><br>
+
+        <button type="sumbit">Enviar Datos</button>
+        <button type="reset">Limpiar Formulario</button>
+
+
+       </form>
+    </main>
+    
+</body>
+</html>
